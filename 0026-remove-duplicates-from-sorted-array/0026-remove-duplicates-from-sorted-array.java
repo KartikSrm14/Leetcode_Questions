@@ -1,20 +1,19 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
-        return Duplicates(nums);
-        
+        int off = 0;
+        int cm = 1;
+        int uni = 1;
+        while(cm<nums.length){
+            if(nums[cm] == nums[cm-1]){
+                cm++;
+            }
+            else{
+                nums[off+1] = nums[cm];
+                uni++;
+                off++;
+                cm++;
+            }
+        }
+        return uni;
     }
-    public static int Duplicates(int[] arr) {
-		int k = 0 ;
-		for (int i=0; i<arr.length; i++) {
-			if(i<arr.length - 1 && arr[i]==arr[i+1]) {
-				continue;
-			}
-			else {
-				arr[k] = arr[i];
-				k++;
-			}
-		}
-		
-		return k;
-	}
 }
