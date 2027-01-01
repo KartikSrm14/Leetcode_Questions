@@ -11,6 +11,7 @@
 | [0035-search-insert-position](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0053-maximum-subarray) |
 | [0064-minimum-path-sum](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0064-minimum-path-sum) |
+| [0088-merge-sorted-array](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0136-single-number) |
@@ -50,6 +51,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -75,6 +77,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/KartikSrm14/Leetcode_Questions/tree/master/0189-rotate-array) |
